@@ -1,0 +1,68 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo global */
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: #0a0f1c;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background: #0a0f1c;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1f2d46;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #00d9ff;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #f0f0f0;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.nav-links li a:hover {
+  color: #00d9ff;
+}
+
+/* Conteúdo */
+main {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #00d9ff;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #d8d8d8;
+}

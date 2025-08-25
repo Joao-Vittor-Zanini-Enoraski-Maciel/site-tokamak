@@ -1,0 +1,27 @@
+# C++
+*.o
+*.so
+*.a
+*.out
+*.exe
+build/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Data files
+*.csv
+*.json
+*.h5
+*.dat
+
+# IDE
+.idea/
+*.user

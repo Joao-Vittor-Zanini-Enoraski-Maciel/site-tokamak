@@ -1,0 +1,32 @@
+analise_plasma.py:
+import pandas as pd
+import numpy as np
+from typing import Dict, Optional
+
+alerta_instabilidade.py:
+import matplotlib.pyplot as plt
+import seaborn as sns
+import pandas as pd
+import numpy as np
+from typing import List, Optional
+import os
+
+main.py:
+import pandas as pd
+import os
+import numpy as np
+from typing import Dict, Any, List
+from datetime import datetime
+
+gerar_graficos.py:
+
+import matplotlib.pyplot as plt
+import seaborn as sns
+import pandas as pd
+import numpy as np
+from typing import List, Optional, Dict, Tuple
+import os
+from datetime import datetime
+
+corrige_csv.py:
+[...]
